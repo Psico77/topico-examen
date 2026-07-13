@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | UPCafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="/index.html"><img src="img/UPlogo.png" alt="Logo de la universidad" class="logo-img" width="50" height="50"></a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/index.html" class="nav-link">Inicio</a></li>
+                <li><a href="/menu.html" class="nav-link">Menú</a></li>
+                <li><a href="/contacto.html" class="nav-link active" aria-current="page">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main class="container">
+        <section class="form-section">
+            <h2>Solicitar Información</h2>
+            <p>Déjanos tus datos y un asesor se pondrá en contacto contigo para resolver todas tus dudas sobre el proceso de admisión.</p>
+            
+            <form id="form-contacto" class="contact-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ej. Pedrito Salmón">
+                </div>
+
+                <div class="form-group">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" required placeholder="pedrito.salmon@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" required placeholder="967 760 6776">
+                </div>
+                <div class="form-group">
+                    <label for="asunto">Asunto</label>
+                    <select name="asunto" id="asunto" required>
+                        <option value="opcion1">Proveedor</option>
+                        <option value="opcion2">Franquicias</option>
+                        <option value="opcion3">Facturación</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="sucursal">Sucursal</label>
+                    <select name="sucursal" id="sucursal" required>
+                        <option value="opcion1">UPcafe Norte</option>
+                        <option value="opcion2">UPcafe Sur</option>
+                        <option value="opcion3">UPcafe Sol</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar mensaje</button>
+            </form>
+            <div id="form-response" class="hidden-message"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Universidad Politécnica de Chiapas.</p>
+    </footer>
+
+    <script src="codigo.js" defer></script>
+</body>
+</html>

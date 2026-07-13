@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpCoffe | Inicio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="/img/UPlogo.png" alt="Logo de la universidad" class="logo-img" width="50" height="50">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/index.html" class="nav-link active">Inicio</a></li>
+                <li><a href="/menu.html" class="nav-link">Menú</a></li>
+                <li><a href="/contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section>
+            <h2>Destacado</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" onclick="moveCarousel(-1)">&#10094;</button>
+
+                <div class="carousel-track">
+                    <div class="carousel-slide">
+                        <img src="img/comida.jpg" alt="Comida">
+                        <div class="carousel-caption">
+                            <h3>Comida de primera calidad</h3>
+                            <p>Contamos con comida preparada localmente por nuestros cocineros.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="img/equipo.jpg" alt="Reuniones">
+                        <div class="carousel-caption">
+                            <h3>Ideal para reuniones</h3>
+                            <p>Contamos con un espacio amplio, ideal para reuniones en equipo acompañados de deliciosos platillos.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="img/ingenieros.jpg" alt="Ingenieros">
+                        <div class="carousel-caption">
+                            <h3>Los favoritos de los ingenieros</h3>
+                            <p>La mayoría de los ingenieros graduados vuelves sólo para probar nuestra comida.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="img/mesero.jpg" alt="Personal competente">
+                        <div class="carousel-caption">
+                            <h3>Personal competente</h3>
+                            <p>Nuestro personal está altamente capacitado para brindar el mejor servicio.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn next" onclick="moveCarousel(1)">&#10095;</button>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h2>Nuestra Historia</h2>
+            <div class="info-content">
+                <p align="justify">Fundado en 2015, <strong>UPCoffe.</strong>Ha sido líder en el sector de cafeterías locales, ofreciendo productos de alta calidad y un servicio excepcional.</p>
+                <br>
+                <p align="justify">Siempre disponibles para reuniones en equipo o comida casual, brindando un ambiente acogedor y cómodo para todos nuestros clientes.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Nuestras Sucursales</h2>
+            <div class="branches-grid">
+                <div class="branch-card">
+                    <img src="img/sucursal1.jpg" alt="Sucursal 1" width="300" height="200">
+                    <h3>UPcafe norte</h3>
+                        <p><img src="img/address.png" alt="Icono de ubicación" class="icon" width="20" height="20"> Valle las cruces norte</p>
+                        <p><img src="img/phone.png" alt="Icono de teléfono" class="icon" width="20" height="20"> 967 345 8797</p>
+                        <p><img src="img/clock.png" alt="Icono de horario" class="icon" width="20" height="20"> 8:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+            <div class ="branches-grid">
+                <div class="branch-card">
+                    <img src="img/sucursal2.jpg" alt="Sucursal 2" width="300" height="200">
+                    <h3>UPcafe sur</h3>
+                        <p><img src="img/address.png" alt="Icono de ubicación" class="icon" width="20" height="20"> Zona amarilla sur</p>
+                        <p><img src="img/phone.png" alt="Icono de teléfono" class="icon" width="20" height="20"> 967 935 8787</p>
+                        <p><img src="img/clock.png" alt="Icono de horario" class="icon" width="20" height="20"> 9:00 AM - 11:00 PM</p>
+                </div>
+            </div>
+            <div class ="branches-grid">
+                <div class="branch-card">
+                    <img src="img/sucursal3.jpg" alt="Sucursal 3" width="300" height="200">
+                    <h3>UPcafe sol</h3>
+                        <p><img src="img/address.png" alt="Icono de ubicación" class="icon" width="20" height="20"> Valle del sol</p>
+                        <p><img src="img/phone.png" alt="Icono de teléfono" class="icon" width="20" height="20"> 967 025 9254</p>
+                        <p><img src="img/clock.png" alt="Icono de horario" class="icon" width="20" height="20"> 7:00 AM - 9:00 PM</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Examen U3 Tópicos. Todos los derechos reservados.</p>
+        <div class="footer-socials">
+            <a href="https://www.facebook.com/PolitecnicaChis/" class="social-link"><img src="img/facebook.png" alt="Facebook" width="20" height="20"></a>
+            <a href="https://www.instagram.com/upchiapas/" class="social-link"><img src="img/instagram.png" alt="Instagram" width="20" height="20"></a>
+        </div>
+    </footer>
+
+    <script src="codigo.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpCoffe | Menú</title>
+    <link class="stylesheet" rel="stylesheet" href="/style.css">
+    <script src="/codigo.js" defer></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="/img/UPlogo.png" alt="Logo de la universidad" class="logo-img" width="50" height="50">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/index.html" class="nav-link">Inicio</a></li>
+                <li><a href="/menu.html" class="nav-link active">Menú</a></li>
+                <li><a href="/contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2>Nuestro Menú</h2>
+        
+        <div class="menu-tabs">
+            <button class="menu-tab-btn active" onclick="filterMenu('desayuno', event)">Desayunos</button>
+            <button class="menu-tab-btn" onclick="filterMenu('comida', event)">Comidas</button>
+            <button class="menu-tab-btn" onclick="filterMenu('cena', event)">Cenas</button>
+            <button class="menu-tab-btn" onclick="filterMenu('bebidas', event)">Bebidas</button>
+        </div>
+
+        <div id="cat-desayuno" class="menu-section active">
+            <div class="menu-item">
+                <img class="menu-item-img" src="/img/desayuno1.jpg" alt="Cereales">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Cereales</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>El cereal es un platillo rico en nutrientes y fácil de preparar, ideal para comenzar el día con energía.</p>
+                </div>
+                <img class="menu-item-img" src="/img/desayuno2.jpg" alt="Frutas">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Frutas</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>La fruta es un platillo rico en nutrientes y fácil de preparar, ideal para comenzar el día con energía.</p>
+                </div>
+                <img class="menu-item-img" src="/img/desayuno3.jpg" alt="Acompañamientos">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Acompañamientos</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Los acompañamientos son platillos ricos en nutrientes y fáciles de preparar, ideales para complementar tu desayuno.</p>
+                </div>
+                <img class="menu-item-img" src="/img/desayuno4.jpg" alt="Huevo y waffles">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Huevo y waffles</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>El huevo y los waffles son platillos ricos en nutrientes y fáciles de preparar, ideales para comenzar el día con energía.</p>
+                </div>
+                <img class="menu-item-img" src="/img/desayuno5.jpg" alt="Ensalada de frutas">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Ensalada de frutas</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>La ensalada de frutas es un platillo rico en nutrientes y fácil de preparar, ideal para comenzar el día con energía.</p>
+                </div>
+                <img class="menu-item-img" src="/img/desayuno6.png" alt="Huevos al gusto">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Huevos al gusto</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Los huevos al gusto son un platillo rico en nutrientes y fácil de preparar, ideal para comenzar el día con energía.</p>
+                </div>
+            </div>    
+        </div>
+
+        <div id="cat-comida" class="menu-section"> 
+            <div class="menu-item">
+                <img class="menu-item-img" src="/img/comida1.jpg" alt="Tacos">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Tacos</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Los tacos son un platillo tradicional mexicano, llenos de sabor y perfectos para cualquier ocasión.</p>
+                </div>
+                <img class="menu-item-img" src="/img/comida2.jpg" alt="Hamburguesa">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Hamburguesa</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>La hamburguesa es un platillo delicioso y popular, ideal para cualquier comida del día.</p>
+                </div>
+                <img class="menu-item-img" src="/img/comida3.jpg" alt="Brochetas">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Brochetas</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Las brochetas son un platillo delicioso y versátil, perfectas para cualquier ocasión.</p>
+                </div>
+                <img class="menu-item-img" src="/img/comida4.jpg" alt="Nachos">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Nachos</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Los nachos son un platillo delicioso y crujiente, perfectos para compartir en cualquier ocasión.</p>
+                </div>
+                <img class="menu-item-img" src="/img/comida5.jpg" alt="Arroz">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Arroz</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>El arroz es un platillo versátil y nutritivo, ideal para acompañar cualquier comida.</p>
+                </div>
+                <img class="menu-item-img" src="/img/comida6.jpg" alt="Empanadas">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Empanadas</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Las empanadas son un platillo delicioso y versátil, perfectas para cualquier ocasión.</p>
+                </div>
+            </div> 
+        </div>
+
+        <div id="cat-cena" class="menu-section"> 
+            <div class="menu-item">
+                <img class="menu-item-img" src="/img/comida1.jpg" alt="Tacos">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Tacos</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Los tacos son un platillo tradicional mexicano, llenos de sabor y perfectos para cualquier ocasión.</p>
+                </div>
+                <img class="menu-item-img" src="/img/comida2.jpg" alt="Hamburguesa">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Hamburguesa</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>La hamburguesa es un platillo delicioso y popular, ideal para cualquier comida del día.</p>
+                </div>
+                <img class="menu-item-img" src="/img/comida3.jpg" alt="Brochetas">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Brochetas</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Las brochetas son un platillo delicioso y versátil, perfectas para cualquier ocasión.</p>
+                </div>
+                <img class="menu-item-img" src="/img/comida4.jpg" alt="Nachos">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Nachos</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Los nachos son un platillo delicioso y crujiente, perfectos para compartir en cualquier ocasión.</p>
+                </div>
+                <img class="menu-item-img" src="/img/comida5.jpg" alt="Arroz">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Arroz</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>El arroz es un platillo versátil y nutritivo, ideal para acompañar cualquier comida.</p>
+                </div>
+                <img class="menu-item-img" src="/img/comida6.jpg" alt="Empanadas">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Empanadas</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Las empanadas son un platillo delicioso y versátil, perfectas para cualquier ocasión.</p>
+                </div>
+            </div> 
+        </div>
+
+        <div id="cat-bebidas" class="menu-section"> 
+            <div class="menu-item">
+                <img class="menu-item-img" src="/img/bebida1.jpg" alt="Limonada">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Limonada</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>La limonada es una bebida refrescante y deliciosa, perfecta para cualquier ocasión.</p>
+                </div>
+                <img class="menu-item-img" src="/img/bebida2.jpg" alt="Jugo de naranja">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Jugo de naranja</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>El jugo de naranja es una bebida refrescante y saludable, ideal para cualquier momento del día.</p>
+                </div>
+                <img class="menu-item-img" src="/img/bebida3.png" alt="Cereza volcánica">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Cereza volcánica</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>La cereza volcánica es una bebida exótica y refrescante, perfecta para sorprender a tus invitados.</p>
+                </div>
+                <img class="menu-item-img" src="/img/bebida4.jpg" alt="Refrescos">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Refrescos</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Los refrescos son bebidas carbonatadas y refrescantes, perfectas para acompañar cualquier comida.</p>
+                </div>
+                <img class="menu-item-img" src="/img/bebida5.jpg" alt="Prime">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Prime</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>Prime es una bebida energética, ideal para mantenerte activo y concentrado durante el día.</p>
+                </div>
+                <img class="menu-item-img" src="/img/bebida6.jpg" alt="Jugo de betabel">
+                <div class="menu-item-info">
+                    <div class="menu-item-title-row">
+                        <h3>Jugo de betabel</h3>
+                        <span class="menu-item-price">$20</span>
+                    </div>
+                    <p>El jugo de betabel es una bebida nutritiva y refrescante, ideal para cualquier momento del día.</p>
+                </div>
+            </div> 
+        </div>
+
+        
+    </main>
+
+    <footer>
+        <p>Examen U3 Tópicos. Todos los derechos reservados.</p>
+        <div class="footer-socials">
+            <a href="https://www.facebook.com/PolitecnicaChis/" class="social-link"><img src="img/facebook.png" alt="Facebook" width="20" height="20"></a>
+            <a href="https://www.instagram.com/upchiapas/" class="social-link"><img src="img/instagram.png" alt="Instagram" width="20" height="20"></a>
+        </div>
+    </footer>
+
+    <script src="codigo.js" defer></script>
+</body>
+</html>
